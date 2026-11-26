@@ -1,0 +1,10 @@
+{
+  "name": "mirafriends-p2p-signaling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sinalização WebSocket efêmera para conexões WebRTC P2P do Mirafriends. Não armazena mensagens ou perfis.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
